@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>116 學測懶人包｜簡約奶油風互動指南</title>
+  <meta name="claude:search" content="116 學年度學科能力測驗（學測）的互動懶人包網頁。可查看重要日程與倒數、三天考程與鈴聲時間、可帶與不可帶的物品、入場流程、作答用筆規定、容易踩雷的事項、違規扣級分查詢，以及可勾選的考前清單。奶油色系簡約風格，適合高三考生在手機上查閱，也可稱為大考中心考試須知整理。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="116 學測懶人包：重要日程、三天考程、攜帶物品、入場流程、作答規定、違規扣分查詢與考前檢查清單。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="116 學測懶人包｜簡約奶油風互動指南" />
+  <meta property="og:description" content="重要日期・考程・應考規定・違規提醒，高三考生考前必讀。" />
+  <meta property="og:locale" content="zh_TW" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: { bg: '#FAF7F2', soft: '#FDFBF7', card: '#FFFFFF', border: '#E8E0D5', line: '#EFE9DF' },
+            oat: '#B08968',
+            'oat-dark': '#967254',
+            caramel: '#4A3B32',
+            'caramel-muted': '#7A6A5F',
+            sage: '#8FA394',
+            'sage-soft': '#EEF3EF',
+            terracotta: '#C86D5C',
+            'terracotta-soft': '#FBF0ED',
+            butter: '#FDF3DC',
+            'butter-border': '#F2DEB0',
+            'orange-soft': '#FCECE0',
+            'crimson-soft': '#F7E1E1',
+          },
+          fontFamily: { sans: ['"Noto Sans TC"', 'system-ui', '-apple-system', 'sans-serif'] },
+          boxShadow: {
+            soft: '0 8px 24px -8px rgba(74, 59, 50, 0.08)',
+            card: '0 4px 16px -4px rgba(74, 59, 50, 0.06)',
+            nav: '0 6px 20px -10px rgba(74, 59, 50, 0.12)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root { color-scheme: light; box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+    html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
+    body {
+      background-color: #FAF7F2;
+      color: #4A3B32;
+      font-family: 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(253, 243, 220, 0.7) 0%, transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(238, 243, 239, 0.65) 0%, transparent 32%);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .tab-panel { animation: fadeSlideUp 0.35s ease forwards; }
+    @keyframes highlightPulse {
+      0% { box-shadow: 0 0 0 0 rgba(176, 137, 104, 0.55); }
+      50% { box-shadow: 0 0 0 10px rgba(176, 137, 104, 0.18); }
+      100% { box-shadow: 0 0 0 0 rgba(176, 137, 104, 0); }
+    }
+    .highlight-pulse { animation: highlightPulse 1.1s ease; }
+    .accordion-content { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.28s ease; }
+    .accordion-item.open .accordion-content { grid-template-rows: 1fr; }
+    .accordion-inner { overflow: hidden; }
+    .accordion-item.open .accordion-arrow { transform: rotate(180deg); }
+    .cream-checkbox:checked + .custom-check { background-color: #8FA394; border-color: #8FA394; }
+    .cream-checkbox:checked + .custom-check svg { opacity: 1; transform: scale(1); }
+    .cream-checkbox:checked ~ .check-text { text-decoration: line-through; color: #9A8D84; }
+  </style>
+</head>
+<body class="min-h-screen text-[15px] sm:text-base leading-relaxed selection:bg-butter selection:text-caramel">
+
+  <header class="relative max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-6">
+    <div class="text-center max-w-2xl mx-auto mb-7">
+      <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-butter border border-butter-border text-oat-dark text-xs font-semibold tracking-wider mb-3 shadow-sm">
+        <span>✨</span> 116 學年度學科能力測驗
+      </span>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-caramel mb-2.5">116 學測懶人包</h1>
+      <p class="text-caramel-muted text-sm sm:text-base font-medium">高三考生必讀｜重要日期・考程・應考規定・違規提醒</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-5">
+      <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-card hover:-translate-y-0.5 transition-all duration-200">
+        <div class="flex items-center gap-2.5 mb-1.5">
+          <span class="w-8 h-8 rounded-xl bg-butter flex items-center justify-center text-base">🪪</span>
+          <h2 class="font-bold text-caramel text-[15px]">證件必帶正本</h2>
+        </div>
+        <p class="text-sm text-caramel-muted leading-snug">每節攜帶應試有效證件正本，<strong class="text-terracotta font-semibold">學生證不能代替</strong>。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-card hover:-translate-y-0.5 transition-all duration-200">
+        <div class="flex items-center gap-2.5 mb-1.5">
+          <span class="w-8 h-8 rounded-xl bg-sage-soft flex items-center justify-center text-base">⏰</span>
+          <h2 class="font-bold text-caramel text-[15px]">入場時間控管</h2>
+        </div>
+        <p class="text-sm text-caramel-muted leading-snug">考試開始 <strong class="text-caramel font-semibold">20 分鐘後</strong>不得入場；留意每節預備鈴與開始鈴。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-card hover:-translate-y-0.5 transition-all duration-200">
+        <div class="flex items-center gap-2.5 mb-1.5">
+          <span class="w-8 h-8 rounded-xl bg-terracotta-soft flex items-center justify-center text-base">📵</span>
+          <h2 class="font-bold text-caramel text-[15px]">電子設備關機</h2>
+        </div>
+        <p class="text-sm text-caramel-muted leading-snug">手機、智慧手錶／手環、耳機不得帶入座；放置物區也要<strong class="text-terracotta font-semibold">完全關機</strong>。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-card hover:-translate-y-0.5 transition-all duration-200">
+        <div class="flex items-center gap-2.5 mb-1.5">
+          <span class="w-8 h-8 rounded-xl bg-orange-soft flex items-center justify-center text-base">🔔</span>
+          <h2 class="font-bold text-caramel text-[15px]">結束鈴立即停筆</h2>
+        </div>
+        <p class="text-sm text-caramel-muted leading-snug">鈴響畢立即停筆，<strong class="text-caramel font-semibold">雙手離開桌面</strong>，不可再擦拭或補寫。</p>
+      </div>
+    </div>
+
+    <div class="bg-butter/70 border border-butter-border rounded-2xl px-4 py-2.5 text-center text-xs sm:text-sm text-caramel-muted">
+      📌 本懶人包依目前提供的學測日程、考程及試場規定整理。遇有疑義，以大考中心正式公告及試場現場指示為準。
+    </div>
+  </header>
+
+  <nav class="sticky top-0 z-30 bg-cream-bg/90 backdrop-blur-md border-y border-cream-border shadow-nav">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6">
+      <div id="tabNav" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-2.5" role="tablist" aria-label="懶人包主題分類">
+        <button data-tab="dates" role="tab" aria-selected="true" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-oat text-white shadow-sm">01 重要日程</button>
+        <button data-tab="schedule" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">02 三天考程</button>
+        <button data-tab="items" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">03 攜帶物品</button>
+        <button data-tab="flow" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">04 入場與流程</button>
+        <button data-tab="answering" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">05 作答規定</button>
+        <button data-tab="mistakes" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">06 容易踩雷區</button>
+        <button data-tab="violations" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">07 違規處理</button>
+        <button data-tab="checklist" role="tab" aria-selected="false" class="tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel">08 考前清單</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-7 sm:py-10 pb-24">
+
+    <section id="panel-dates" class="tab-panel">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 01</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-caramel">重要日程表</h2>
+          <p class="text-sm text-caramel-muted mt-1">把握每個關鍵時間點，提前查詢考場與成績。</p>
+        </div>
+        <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-soft flex items-center gap-4 min-w-[270px]">
+          <div class="w-12 h-12 rounded-2xl bg-butter flex items-center justify-center text-2xl shrink-0">⏳</div>
+          <div>
+            <p class="text-xs font-semibold text-caramel-muted">距離 116 學測（2027/01/22）</p>
+            <div id="countdownDisplay" class="text-lg sm:text-xl font-bold text-oat-dark tabular-nums">計算中...</div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-8 shadow-soft">
+        <div id="datesTimeline" class="relative pl-6 sm:pl-8 space-y-6 before:content-[''] before:absolute before:left-[9px] sm:before:left-[13px] before:top-2 before:bottom-2 before:w-0.5 before:bg-cream-border"></div>
+        <div class="mt-6 pt-4 border-t border-cream-line text-xs text-caramel-muted">
+          ※ 查看試場及座位日期（116.01.21 14:00–16:00）補充自大考中心 PDF 考前檢查表；其餘日程依提供之重要日程表整理。
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-schedule" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 02</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">三天考程表</h2>
+        <p class="text-sm text-caramel-muted mt-1">點選日期切換檢視，清楚掌握各節考試與鈴聲時間。</p>
+      </div>
+      <div class="flex flex-wrap gap-2 mb-6" id="dayFilterGroup">
+        <button data-day="all" class="day-btn px-4 py-2 rounded-full text-sm font-semibold bg-oat text-white shadow-sm transition-all">總覽</button>
+        <button data-day="day1" class="day-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all">Day 1｜1/22（五）</button>
+        <button data-day="day2" class="day-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all">Day 2｜1/23（六）</button>
+        <button data-day="day3" class="day-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all">Day 3｜1/24（日）</button>
+      </div>
+      <div id="scheduleContainer" class="grid grid-cols-1 gap-5 mb-6"></div>
+
+      <div class="bg-butter border border-butter-border rounded-3xl p-5 sm:p-6 shadow-card">
+        <h3 class="font-bold text-caramel text-base mb-3 flex items-center gap-2"><span>🔔</span> 預備鈴・最遲入場・可離場時間速記</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-sm">
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-butter-border/60">
+            <p class="font-bold text-caramel mb-1">上午場</p>
+            <p class="text-caramel-muted">預備鈴：<strong class="text-caramel">09:15</strong></p>
+            <p class="text-caramel-muted">截止入場：<strong class="text-terracotta">09:40</strong></p>
+            <p class="text-caramel-muted">始可離場：<strong class="text-sage">10:20</strong></p>
+          </div>
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-butter-border/60">
+            <p class="font-bold text-caramel mb-1">下午場</p>
+            <p class="text-caramel-muted">預備鈴：<strong class="text-caramel">12:45</strong></p>
+            <p class="text-caramel-muted">截止入場：<strong class="text-terracotta">13:10（01:10）</strong></p>
+            <p class="text-caramel-muted">始可離場：<strong class="text-sage">13:50（01:50）</strong></p>
+          </div>
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-butter-border/60">
+            <p class="font-bold text-caramel mb-1">國文(二) 國寫</p>
+            <p class="text-caramel-muted">預備鈴：<strong class="text-caramel">15:15（03:15）</strong></p>
+            <p class="text-caramel-muted">截止入場：<strong class="text-terracotta">15:40（03:40）</strong></p>
+            <p class="text-caramel-muted">始可離場：<strong class="text-sage">16:20（04:20）</strong></p>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-caramel-muted mt-3.5">
+          ※ 考試開始 <strong class="text-caramel">20 分鐘後</strong>不得入場；開始 <strong class="text-caramel">60 分鐘內</strong>原則上不得離場。
+        </p>
+      </div>
+    </section>
+
+    <section id="panel-items" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 03</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">考試要帶什麼？</h2>
+        <p class="text-sm text-caramel-muted mt-1">分類篩選應考物品，避免誤帶違禁品進試場。</p>
+      </div>
+      <div class="flex flex-wrap gap-2 mb-6" id="itemFilterGroup">
+        <button data-filter="all" class="item-btn px-4 py-2 rounded-full text-sm font-semibold bg-oat text-white shadow-sm transition-all">全部</button>
+        <button data-filter="required" class="item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all">必備證件與文具</button>
+        <button data-filter="allowed" class="item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-sage border border-sage/40 hover:bg-sage-soft transition-all">可以帶進座位</button>
+        <button data-filter="forbidden" class="item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-terracotta border border-terracotta/40 hover:bg-terracotta-soft transition-all">不可帶進座位</button>
+      </div>
+      <div id="itemsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+
+      <div class="mt-8 space-y-5">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="font-bold text-caramel text-lg flex items-center gap-2"><span>🖼️</span> 大考中心簡章原圖參考</h3>
+          <span class="text-xs text-caramel-muted bg-butter/80 border border-butter-border px-3 py-1 rounded-full">點擊圖片可放大檢視細節</span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-4 sm:p-5 shadow-card">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h4 class="font-bold text-caramel text-base">應試有效證件範例</h4>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-cream-bg border border-cream-border text-oat-dark">原圖呈現</span>
+            </div>
+            <button type="button" data-lightbox-caption="應試有效證件範例（國民身分證、有照片之全民健康保險卡、汽機車駕駛執照、中華民國身心障礙證明、護照、居留證）" class="lightbox-trigger group w-full block rounded-2xl overflow-hidden border border-cream-border bg-white focus:outline-none focus:ring-2 focus:ring-oat/40">
+              <img src="assets/id-cards.jpg" alt="應試有效證件範例：國民身分證、有照片之全民健康保險卡、汽機車駕駛執照、中華民國身心障礙證明、護照、居留證" class="w-full h-auto block" />
+            </button>
+            <p class="text-xs text-caramel-muted mt-2.5 text-center">國民身分證・有照片健保卡・駕照・身障證明・護照・居留證（點擊可放大）</p>
+          </div>
+
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-4 sm:p-5 shadow-card">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h4 class="font-bold text-caramel text-base">直尺、三角板、量角器、圓規範例與規範</h4>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-cream-bg border border-cream-border text-oat-dark">原圖呈現</span>
+            </div>
+            <button type="button" data-lightbox-caption="直尺、三角板、量角器、圓規之範例與規範說明" class="lightbox-trigger group w-full block rounded-2xl overflow-hidden border border-cream-border bg-white focus:outline-none focus:ring-2 focus:ring-oat/40">
+              <img src="assets/math-tools.jpg" alt="直尺、三角板、量角器、圓規之範例與規範說明" class="w-full h-auto block" />
+            </button>
+            <p class="text-xs text-caramel-muted mt-2.5 text-center">直尺・三角板・量角器・圓規之範例與規範說明（點擊可放大）</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-flow" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 04</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">入場與考試流程</h2>
+        <p class="text-sm text-caramel-muted mt-1">點選上方步驟按鈕即可快速跳轉至對應說明卡片。</p>
+      </div>
+      <div id="flowStepBtns" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-2 mb-5"></div>
+      <div id="flowContainer" class="space-y-4"></div>
+    </section>
+
+    <section id="panel-answering" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 05</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">作答規定</h2>
+        <p class="text-sm text-caramel-muted mt-1">不同題型用筆不一樣，劃記清楚才不吃虧。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-6 shadow-soft mb-6 overflow-x-auto">
+        <h3 class="font-bold text-caramel text-lg mb-4 flex items-center gap-2"><span>✏️</span> 不同題型，用筆不一樣</h3>
+        <table class="w-full text-left border-collapse min-w-[460px]">
+          <thead>
+            <tr class="border-b border-cream-border text-sm text-caramel-muted">
+              <th class="py-3 px-3 font-semibold">題型</th>
+              <th class="py-3 px-3 font-semibold">使用文具</th>
+              <th class="py-3 px-3 font-semibold">更正方式</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-cream-line text-sm sm:text-[15px]">
+            <tr>
+              <td class="py-3.5 px-3 font-semibold text-caramel">選擇（填）題</td>
+              <td class="py-3.5 px-3"><span class="inline-block px-2.5 py-0.5 rounded-lg bg-cream-bg border border-cream-border font-medium">黑色 2B 鉛筆</span></td>
+              <td class="py-3.5 px-3 text-caramel-muted">橡皮擦；<span class="text-terracotta font-semibold">不可用修正帶（液）</span></td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-3 font-semibold text-caramel">作圖題</td>
+              <td class="py-3.5 px-3"><span class="inline-block px-2.5 py-0.5 rounded-lg bg-cream-bg border border-cream-border font-medium">黑色 2B 鉛筆</span></td>
+              <td class="py-3.5 px-3 text-caramel-muted">橡皮擦；<span class="text-terracotta font-semibold">不可用修正帶（液）</span></td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-3 font-semibold text-caramel">其他非選擇題（如國寫）</td>
+              <td class="py-3.5 px-3"><span class="inline-block px-2.5 py-0.5 rounded-lg bg-butter border border-butter-border font-medium">黑色墨水筆（建議 0.5～0.7mm）</span></td>
+              <td class="py-3.5 px-3 text-sage font-semibold">可使用修正帶（液）</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="mt-4 bg-butter/80 border border-butter-border rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+          <span class="text-2xl shrink-0">💡</span>
+          <div class="text-sm text-caramel-muted">
+            <p class="font-bold text-caramel mb-0.5">選擇題劃記原則：「粗、黑、清晰、方格劃滿」</p>
+            <p>太淡、太細、超出方格或擦拭不清，可能影響機器辨識。一般答題卷每人以一張為限，不得要求增補；試題本空白處可作草稿。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-mistakes" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 06</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">容易踩雷區</h2>
+        <p class="text-sm text-caramel-muted mt-1">整理考生最容易疏忽的 8 件事，考前再提醒自己一次。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-6 shadow-soft">
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <h3 class="font-bold text-caramel text-lg flex items-center gap-2"><span>⚠️</span> 考試容易踩雷的 8 件事</h3>
+          <button id="toggleAllMistakes" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-cream-bg border border-cream-border text-caramel-muted hover:text-caramel transition-colors">全部展開</button>
+        </div>
+        <div id="mistakesAccordion" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <section id="panel-violations" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 07</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">違規處理：扣幾級分？</h2>
+        <p class="text-sm text-caramel-muted mt-1">輸入關鍵字或篩選罰則等級，快速查詢 18 項常見學測處分。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-3xl p-4 sm:p-5 shadow-card mb-5 space-y-3.5">
+        <div class="relative">
+          <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-caramel-muted">🔍</span>
+          <input id="violationSearch" type="text" placeholder="搜尋違規關鍵字，例如：手機、飲水、手錶、簽名、遲到..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-cream-bg border border-cream-border text-sm text-caramel placeholder:text-caramel-muted/70 focus:outline-none focus:ring-2 focus:ring-oat/40 focus:border-oat transition-all" />
+        </div>
+        <div class="flex flex-wrap gap-2" id="violationFilterGroup">
+          <button data-level="all" class="vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-oat text-white shadow-sm transition-all">全部 (18)</button>
+          <button data-level="1" class="vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-butter text-caramel border border-butter-border transition-all">扣 1 級分</button>
+          <button data-level="2" class="vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-orange-soft text-caramel border border-[#ECCAB0] transition-all">扣 2 級分</button>
+          <button data-level="3" class="vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta-soft text-terracotta border border-terracotta/40 transition-all">扣 3 級分</button>
+          <button data-level="severe" class="vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-crimson-soft text-[#8E3535] border border-[#DFB5B5] transition-all">不予計分／取消資格</button>
+        </div>
+      </div>
+      <div id="violationsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+      <div id="violationsEmpty" class="hidden text-center py-12 bg-cream-card border border-cream-border rounded-3xl text-caramel-muted">
+        <p class="text-2xl mb-2">🍵</p>
+        <p class="text-sm font-medium">找不到符合條件的違規項目，試試看其他關鍵字吧！</p>
+      </div>
+      <div class="mt-5 bg-butter/70 border border-butter-border rounded-2xl px-4 py-3 text-xs sm:text-sm text-caramel-muted">
+        ⚠️ <strong>注意：</strong>表格列出常見情境，並非完整違規條文。若同一事件涉及多項規定、再犯或情節重大，可能加重處分；英聽與分科測驗的扣分單位不同，本表只列學測級分。
+      </div>
+    </section>
+
+    <section id="panel-checklist" class="tab-panel hidden">
+      <div class="mb-6">
+        <p class="text-xs font-bold tracking-widest text-oat uppercase mb-1">SECTION 08</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-caramel">考前最後檢查清單</h2>
+        <p class="text-sm text-caramel-muted mt-1">勾選狀態會自動儲存在瀏覽器中，重新整理也不會不見。</p>
+      </div>
+      <div class="bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-6 shadow-soft mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <div>
+            <p class="text-sm font-bold text-caramel">準備完成度</p>
+            <p id="checklistStatusText" class="text-xs text-caramel-muted">已完成 0 / 6 項檢查</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span id="checklistPercent" class="text-xl font-bold text-sage tabular-nums">0%</span>
+            <button id="resetChecklistBtn" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream-bg border border-cream-border text-caramel-muted hover:text-terracotta hover:border-terracotta/40 transition-colors">一鍵重置</button>
+          </div>
+        </div>
+        <div class="w-full h-3.5 rounded-full bg-cream-bg border border-cream-border overflow-hidden">
+          <div id="checklistProgressBar" class="h-full bg-sage rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <div id="checklistItems" class="mt-5 space-y-2.5"></div>
+      </div>
+
+      <div class="mb-4">
+        <h3 class="font-bold text-caramel text-lg mb-3.5 flex items-center gap-2"><span>🫶</span> 遇到突發狀況怎麼辦？</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-5 shadow-card">
+            <span class="w-10 h-10 rounded-2xl bg-butter flex items-center justify-center text-xl mb-3">✋</span>
+            <h4 class="font-bold text-caramel mb-1.5">證件／座位／試題有問題</h4>
+            <p class="text-sm text-caramel-muted leading-relaxed">立即舉手告知監試人員，由試場人員協助確認與處理。</p>
+          </div>
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-5 shadow-card">
+            <span class="w-10 h-10 rounded-2xl bg-sage-soft flex items-center justify-center text-xl mb-3">🌤️</span>
+            <h4 class="font-bold text-caramel mb-1.5">環境影響應考</h4>
+            <p class="text-sm text-caramel-muted leading-relaxed">光線、溫度、聲響等影響應考時，於情事發生當下立即向監試或試務人員反映。</p>
+          </div>
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-5 shadow-card">
+            <span class="w-10 h-10 rounded-2xl bg-terracotta-soft flex items-center justify-center text-xl mb-3">🏥</span>
+            <h4 class="font-bold text-caramel mb-1.5">身體不適或醫療需求</h4>
+            <p class="text-sm text-caramel-muted leading-relaxed">需要醫療器材或飲水服藥者，依規定事先申請或於考前向試務辦公室辦理，不要自行處理。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 text-center bg-sage-soft border border-sage/30 rounded-3xl py-5 px-4">
+        <p class="font-bold text-caramel text-base sm:text-lg">穩定作答、遵守規定，把會寫的分數好好拿下來！</p>
+        <p class="text-sm text-caramel-muted mt-1">祝 116 學測所有考生考試順利 ✨</p>
+      </div>
+    </section>
+
+  </main>
+
+  <button id="backToTop" aria-label="回到頂部" class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-cream-card border border-cream-border shadow-soft text-oat-dark hover:bg-butter hover:-translate-y-0.5 transition-all duration-200 opacity-0 pointer-events-none flex items-center justify-center">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-caramel text-white text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <div id="imageLightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-caramel/80 backdrop-blur-sm p-4 sm:p-6" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+    <div class="relative max-w-4xl w-full max-h-[90vh] bg-cream-card border border-cream-border rounded-3xl p-3 sm:p-5 shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between gap-3 pb-3 mb-3 border-b border-cream-line">
+        <p id="lightboxCaption" class="text-sm font-bold text-caramel truncate"></p>
+        <button id="closeLightboxBtn" type="button" aria-label="關閉預覽" class="w-9 h-9 rounded-full bg-cream-bg border border-cream-border text-caramel hover:bg-butter flex items-center justify-center shrink-0 transition-colors">✕</button>
+      </div>
+      <div class="overflow-auto rounded-2xl bg-white border border-cream-line flex items-center justify-center">
+        <img id="lightboxImg" src="" alt="" class="max-w-full h-auto block" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DATES_DATA = [
+      { date: '116.01.05（二）', title: '開放應考資訊查詢', desc: '含應試號碼、考試地點等；公布試場分配表；簡訊通知應試號碼。', tag: '考前查詢', badgeClass: 'bg-butter text-oat-dark border-butter-border', dotClass: 'bg-oat' },
+      { date: '116.01.21（四）14:00–16:00', title: '查看試場及座位', desc: '熟悉試場平面圖（含試務辦公室位置等）、緊急疏散路線及交通動線。', tag: '補充自 PDF', badgeClass: 'bg-sage-soft text-sage border-sage/30', dotClass: 'bg-sage' },
+      { date: '116.01.22（五）～116.01.24（日）', title: '116 學測正式考試', desc: '共三天，依序考數A／自然、英文／國綜／國寫、數B／社會。', tag: '重要考試日', badgeClass: 'bg-terracotta-soft text-terracotta border-terracotta/40', dotClass: 'bg-terracotta' },
+      { date: '116.01.23（六）～116.01.25（一）', title: '公布考科選擇題答案', desc: '大考中心公告各考科選擇題參考答案供考生核對。', tag: '對答案', badgeClass: 'bg-cream-bg text-caramel-muted border-cream-border', dotClass: 'bg-oat' },
+      { date: '116.02.25（四）', title: '公布成績與開放查詢', desc: '開放網路查詢 116 學測成績。', tag: '放榜日', badgeClass: 'bg-butter text-oat-dark border-butter-border', dotClass: 'bg-oat' },
+      { date: '116.02.26（五）', title: '簡訊通知成績', desc: '寄送企業簡訊通知學測成績（需確認報名聯絡電話可接收企業簡訊）。', tag: '通知', badgeClass: 'bg-cream-bg text-caramel-muted border-cream-border', dotClass: 'bg-sage' },
+    ];
+
+    const SCHEDULE_DATA = [
+      { id: 'day1', label: 'Day 1', date: '1月22日（星期五）', sessions: [
+        { period: '上午', subject: '數學 A', time: '09:20–11:00', prep: '09:15', late: '09:40', leave: '10:20' },
+        { period: '下午', subject: '自然', time: '12:50–02:40（14:40）', prep: '12:45', late: '01:10（13:10）', leave: '01:50（13:50）' },
+      ] },
+      { id: 'day2', label: 'Day 2', date: '1月23日（星期六）', sessions: [
+        { period: '上午', subject: '英文', time: '09:20–11:00', prep: '09:15', late: '09:40', leave: '10:20' },
+        { period: '下午', subject: '國文(一) 國綜', time: '12:50–02:20（14:20）', prep: '12:45', late: '01:10（13:10）', leave: '01:50（13:50）', highlight: true, note: '特別留意：結束時間為 14:20（02:20）' },
+        { period: '下午加場', subject: '國文(二) 國寫', time: '03:20–04:50（15:20–16:50）', prep: '03:15（15:15）', late: '03:40（15:40）', leave: '04:20（16:20）' },
+      ] },
+      { id: 'day3', label: 'Day 3', date: '1月24日（星期日）', sessions: [
+        { period: '上午', subject: '數學 B', time: '09:20–11:00', prep: '09:15', late: '09:40', leave: '10:20' },
+        { period: '下午', subject: '社會', time: '12:50–02:40（14:40）', prep: '12:45', late: '01:10（13:10）', leave: '01:50（13:50）' },
+      ] },
+    ];
+
+    const ITEMS_DATA = [
+      { category: 'required', title: '應試有效證件正本（6 種擇一）', badge: '必備證件', badgeStyle: 'bg-butter text-oat-dark border-butter-border', cardBorder: 'border-butter-border', icon: '🪪',
+        items: ['國民身分證', '有照片之全民健康保險卡', '汽機車駕駛執照', '中華民國身心障礙證明', '護照', '居留證'],
+        note: '重要提醒：學生證不是有效證件！未於該節結束鈴響前補交正本扣 1 級分。', noteType: 'warn' },
+      { category: 'required', title: '必備考試文具', badge: '必備文具', badgeStyle: 'bg-butter text-oat-dark border-butter-border', cardBorder: 'border-cream-border', icon: '✏️',
+        items: ['黑色 2B 軟心鉛筆、橡皮擦', '黑色墨水筆（建議筆尖約 0.5～0.7mm）', '修正帶或修正液（僅非選非作圖題使用）', '直尺、三角板、量角器、圓規（依需要攜帶，不可含符號、圓形圖形或非量測用數學式）'],
+        note: '提醒：選擇（填）題及作圖題更正請用橡皮擦，不可使用修正帶／液。', noteType: 'info' },
+      { category: 'allowed', title: '可以帶進座位（必要時配合檢查）', badge: '可以帶', badgeStyle: 'bg-sage-soft text-sage border-sage/30', cardBorder: 'border-sage/30', icon: '✅',
+        items: [
+          '無文字符號的文具盒（袋）、透明墊板',
+          '一般鐘錶（手錶、小型時鐘）：不得有計算、記憶、通訊、傳輸、拍攝、錄影、AI 生成等功能，也不得發出聲響或閃光',
+          '手帕、袖珍包衛生紙（僅供正常使用，不得註記文字或符號）',
+          '因病情需要使用毛巾、坐墊（須於考前向試務辦公室報備並接受檢查）',
+          '連帽衣物、耳塞，或因身體狀況使用帽子、口罩、手套、圍巾、非電子式傳統暖暖包等（查驗時不得妨礙辨識面貌）',
+        ],
+        note: '建議考前先關閉一般鐘錶的鬧鈴功能，避免發出聲響扣分。', noteType: 'sage' },
+      { category: 'forbidden', title: '不可帶進座位（應放置臨時置物區）', badge: '不可帶', badgeStyle: 'bg-terracotta-soft text-terracotta border-terracotta/40', cardBorder: 'border-terracotta/30', icon: '⛔',
+        items: [
+          '手機、智慧眼鏡、智慧手錶、智慧手環、耳機、智慧飾品（如戒指、耳環）',
+          '計算機、電子辭典、翻譯筆、多媒體播放器、微攝影裝置等具傳輸／通訊／記憶／掃描／拍攝／錄影／翻譯／計算或 AI 生成功能的設備',
+          '教科書、參考書、補習班文宣、詞彙卡、計算紙，以及標有數學算式、函數或函數圖形的文具用品',
+          '動物、昆蟲或其標本、擬真模型、布偶等與考試無關或可能影響秩序的物品',
+        ],
+        note: '手機與電子穿戴裝置放置臨時置物區時，均須「完全關機」（含鬧鈴、震動、提示音等）；開啟飛航模式或靜音皆不算完全關機！', noteType: 'warn' },
+    ];
+
+    const FLOW_STEPS = [
+      { step: 1, label: '預備鈴', icon: '🔔', timing: '考試前 5 分鐘', title: '預備鈴響起即可入場', points: [
+        '學測每節考試前 5 分鐘響起預備鈴，響起後即可進入試場。',
+        '監試人員發卷時，若尚未響預備鈴，考生須先離開試場。',
+        '進試場前請再次確認手機、智慧穿戴裝置已完全關機並放至臨時置物區。',
+      ] },
+      { step: 2, label: '入座檢查', icon: '👀', timing: '預備鈴後～開始鈴前', title: '入座後先檢查這 5 件事', points: [
+        '確認座位標示單上的姓名、應試號碼、報考科目正確。',
+        '以「目視方式」核對答題卷姓名與應試號碼；切記不可翻閱答題卷！',
+        '檢查試題本、答題卷科目是否正確，頁面是否完整，條碼及卷面有無污損。',
+        '每節將應試有效證件正本放在桌面座位標示單旁。',
+        '若發現座位、答題卷或試題有誤，於開始鈴響前舉手請監試人員處理。',
+      ] },
+      { step: 3, label: '開始鈴', icon: '✍️', timing: '考試正式開始', title: '響鈴後才能簽名與作答', points: [
+        '開始鈴響起後，才可在答題卷「確認後考生簽名」欄以正楷簽全名並開始作答。',
+        '開始鈴前不可翻閱試題、答題卷，也不可簽名、書寫、劃記或作答（違者扣 2 級分）。',
+        '未在指定欄位以正楷簽全名，扣 1 級分。',
+      ] },
+      { step: 4, label: '考試中', icon: '🧘', timing: '專注作答期間', title: '遵守試場秩序', points: [
+        '考試中不得飲水、飲食、抽菸或嚼口香糖（因治療需要者須事先申請）。',
+        '物品掉落時先舉手，經監試人員同意後再撿拾。',
+        '考試開始後不可自行離座或站立；開始 60 分鐘內原則上不得離場。',
+      ] },
+      { step: 5, label: '結束鈴', icon: '🛑', timing: '考試結束響畢', title: '立即停筆，雙手離開桌面', points: [
+        '結束鈴聲響畢，立即停止所有作答動作：寫字、簽名、增減文字或標點、擦拭、加黑劃記。',
+        '雙手離開桌面，靜候監試人員處理。',
+        '離場前確認已將答題卷及試題本交監試人員點收，不可逕自攜出。',
+      ] },
+    ];
+
+    const MISTAKES_DATA = [
+      { num: 1, title: '考試中飲水、飲食、抽菸或嚼口香糖', desc: '違規扣該節學測 1 級分。因治療需要者須依規定事先申請。' },
+      { num: 2, title: '選擇（填）題用錯筆或使用修正帶', desc: '選擇（填）題須使用黑色 2B 鉛筆；更正用橡皮擦，不能用修正帶（液）。' },
+      { num: 3, title: '作圖題使用修正帶（液）', desc: '作圖題須使用黑色 2B 鉛筆；更正用橡皮擦，不能用修正帶（液）。' },
+      { num: 4, title: '其他非選擇題沒用黑色墨水筆', desc: '其他非選擇題（如國寫）應使用黑色墨水筆（建議 0.5～0.7mm）；更正可使用修正帶（液）。' },
+      { num: 5, title: '結束鈴響後仍繼續作答或擦拭', desc: '扣 1 級分；經制止仍繼續，可能加重扣分，甚至該節不予計分。' },
+      { num: 6, title: '考試中擅自離座、站立或自行撿物品', desc: '考試開始後不可自行離座或站立；物品掉落須先舉手，經監試人員同意再撿拾。' },
+      { num: 7, title: '手機或智慧穿戴裝置帶入座／未完全關機', desc: '手機等不可攜帶入座物品必須放在臨時置物區；手機及電子穿戴裝置須完全關機（含鬧鈴、震動、提示音）。' },
+      { num: 8, title: '忘記把證件正本放在桌旁供查驗', desc: '每節都要將應試有效證件正本放在桌面座位標示單旁，以供查驗。學生證不算有效證件。' },
+    ];
+
+    const VIOLATIONS_DATA = [
+      { text: '飲水、飲食、抽菸、嚼口香糖；未經申請飲水或服藥', penalty: '扣 1 級分；制止不聽或再犯，得加重扣分', level: '1', label: '扣 1 級分' },
+      { text: '交談、擾亂秩序或影響他人作答', penalty: '扣 1 級分；制止不聽或再犯，得請離場且該節不予計分；情節重大取消資格', level: '1', label: '扣 1 級分起' },
+      { text: '未於該節結束鈴響前補交有效證件正本', penalty: '扣 1 級分', level: '1', label: '扣 1 級分' },
+      { text: '開始鈴前翻閱試題／答題卷，或簽名、書寫、劃記、作答', penalty: '扣 2 級分；制止後再犯，該節不予計分', level: '2', label: '扣 2 級分' },
+      { text: '未經許可離座（含站立）', penalty: '扣 1 級分；離座後仍作答，另扣 2 級分', level: '1', label: '扣 1 級分起' },
+      { text: '結束鈴響後仍有作答動作', penalty: '扣 1 級分；制止 1 次仍繼續扣 2 級分；制止 2 次仍繼續扣 3 級分；制止 3 次以上或情節重大，得收卷並加重處分', level: '1', label: '扣 1 級分起' },
+      { text: '手機放臨時置物區但未完全關機', penalty: '扣 3 級分', level: '3', label: '扣 3 級分' },
+      { text: '智慧手錶、手環、耳機等電子裝置未關機，或隨身攜帶／放在抽屜、桌椅下、座位旁（無論是否關機）', penalty: '扣 3 級分；拒絕交出或查驗，該節不予計分；明確使用，該節不予計分', level: '3', label: '扣 3 級分起' },
+      { text: '智慧眼鏡於開始鈴後仍配戴、隨身攜帶或放在座位附近（無論是否使用）', penalty: '該節不予計分；拒絕交出或查驗，取消考試資格', level: 'severe', label: '不予計分／取消' },
+      { text: '其他禁止入座物品隨身攜帶或放在座位附近', penalty: '扣 2 級分；明確使用扣 3 級分；情節重大得加重或該節不予計分', level: '2', label: '扣 2 級分起' },
+      { text: '物品於考試開始後發出聲響', penalty: '扣 1 級分；若影響秩序扣 3 級分；不配合處置再犯，得加重或該節不予計分', level: '1', label: '扣 1 級分起' },
+      { text: '考試開始 20 分鐘後仍入場', penalty: '該節不予計分；經制止仍強行入場，取消考試資格', level: 'severe', label: '不予計分／取消' },
+      { text: '同一試場坐錯座位', penalty: '20 分鐘內且作答前自行發現：不扣分；20 分鐘後或作答後自行發現：扣 1 級分；由監試發現：扣 2 級分', level: '2', label: '依狀況 0–2 級分' },
+      { text: '誤入同一考區其他試場', penalty: '20 分鐘內自行發現：作答前扣 1 級分、作答後扣 2 級分；監試發現扣 3 級分；逾 20 分鐘或跨考區，該節不予計分', level: '3', label: '依狀況 1–3 級分起' },
+      { text: '未在答題卷指定欄位以正楷簽全名', penalty: '扣 1 級分', level: '1', label: '扣 1 級分' },
+      { text: '在答題卷留下可辨識身分的文字／符號，或寫畫與測驗無關內容', penalty: '扣 1 級分，得視情節加重', level: '1', label: '扣 1 級分' },
+      { text: '結束離場前未將答題卷或試題本交監試點收', penalty: '扣 1 級分；逕自攜出，該節不予計分', level: '1', label: '扣 1 級分起' },
+      { text: '舞弊（夾帶、傳遞答案、抄襲、暗號等）及代考、偽造證件、脅迫協助、集體或電子通訊舞弊', penalty: '舞弊：該節不予計分｜代考／偽造證件／脅迫／集體／電子通訊舞弊：取消考試資格', level: 'severe', label: '不予計分／取消' },
+    ];
+
+    const CHECKLIST_ITEMS = [
+      '應試有效證件正本（國民身分證、有照片之全民健康保險卡、汽機車駕駛執照、中華民國身心障礙證明、護照或居留證等）',
+      '查詢應試號碼與考試地點(116年1月5日公布)',
+      '傳統指針型手錶',
+      '應考文具： 無文字符號之文具盒(袋)、黑色2B軟心鉛筆、黑色墨水的原子筆、橡皮擦、修正帶(液)、直尺、三角板、量角器、圓規。',
+      '要讀的筆記、書籍、講義',
+      '其他(水壺、衛生紙、個人藥品.....等)',
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2200);
+    }
+
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    const panelMap = { dates: 'panel-dates', schedule: 'panel-schedule', items: 'panel-items', flow: 'panel-flow', answering: 'panel-answering', mistakes: 'panel-mistakes', violations: 'panel-violations', checklist: 'panel-checklist' };
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => {
+          b.setAttribute('aria-selected', 'false');
+          b.className = 'tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 hover:text-caramel';
+        });
+        btn.setAttribute('aria-selected', 'true');
+        btn.className = 'tab-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 bg-oat text-white shadow-sm';
+        tabPanels.forEach(p => p.classList.add('hidden'));
+        const activePanel = document.getElementById(panelMap[target]);
+        if (activePanel) {
+          activePanel.classList.remove('hidden');
+          activePanel.style.animation = 'none';
+          activePanel.offsetHeight;
+          activePanel.style.animation = '';
+        }
+        btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+    });
+
+    function renderDates() {
+      const container = document.getElementById('datesTimeline');
+      container.innerHTML = DATES_DATA.map(item => `
+        <div class="relative">
+          <span class="absolute -left-6 sm:-left-8 top-1.5 w-4 h-4 rounded-full ${item.dotClass} ring-4 ring-cream-card border border-white"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-cream-bg/70 hover:bg-cream-bg border border-cream-border/80 rounded-2xl p-4 transition-colors">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-1">
+                <span class="font-bold text-oat-dark text-sm sm:text-base tabular-nums">${item.date}</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full border ${item.badgeClass}">${item.tag}</span>
+              </div>
+              <h3 class="font-bold text-caramel text-base sm:text-lg">${item.title}</h3>
+              <p class="text-sm text-caramel-muted mt-0.5">${item.desc}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateCountdown() {
+      const display = document.getElementById('countdownDisplay');
+      const target = new Date('2027-01-22T09:20:00+08:00').getTime();
+      const diff = target - Date.now();
+      if (diff <= 0) { display.textContent = '考試進行中或已結束，加油！'; return; }
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      display.textContent = `${days} 天 ${hours} 時 ${mins} 分`;
+    }
+
+    function renderSchedule(filterDay = 'all') {
+      const container = document.getElementById('scheduleContainer');
+      const list = filterDay === 'all' ? SCHEDULE_DATA : SCHEDULE_DATA.filter(d => d.id === filterDay);
+      container.innerHTML = list.map(day => `
+        <div class="bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-6 shadow-soft">
+          <div class="flex items-center gap-3 mb-4 pb-3 border-b border-cream-line">
+            <span class="px-3 py-1 rounded-full bg-butter border border-butter-border text-oat-dark font-bold text-xs">${day.label}</span>
+            <h3 class="text-xl font-bold text-caramel">${day.date}</h3>
+          </div>
+          <div class="grid grid-cols-1 ${day.sessions.length >= 3 ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-3.5">
+            ${day.sessions.map(s => `
+              <div class="${s.highlight ? 'bg-terracotta-soft/60 border-terracotta/50 ring-1 ring-terracotta/20' : 'bg-cream-bg/80 border-cream-border'} border rounded-2xl p-4 hover:border-oat/50 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <span class="text-xs font-semibold text-caramel-muted">${s.period}</span>
+                  <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${s.highlight ? 'bg-terracotta text-white' : 'bg-white border border-cream-border text-oat-dark'} tabular-nums">${s.time}</span>
+                </div>
+                <h4 class="text-lg font-bold text-caramel mb-2">${s.subject}</h4>
+                ${s.note ? `<p class="text-xs font-semibold text-terracotta mb-2.5">※ ${s.note}</p>` : ''}
+                <div class="flex flex-wrap gap-1.5 text-xs">
+                  <span class="px-2 py-1 rounded-lg bg-white border border-cream-border text-caramel-muted">預備鈴 <strong class="text-caramel">${s.prep}</strong></span>
+                  <span class="px-2 py-1 rounded-lg bg-terracotta-soft text-terracotta">截止 <strong>${s.late}</strong></span>
+                  <span class="px-2 py-1 rounded-lg bg-sage-soft text-sage">可離場 <strong>${s.leave}</strong></span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.day-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.day-btn').forEach(b => {
+          b.className = 'day-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all';
+        });
+        btn.className = 'day-btn px-4 py-2 rounded-full text-sm font-semibold bg-oat text-white shadow-sm transition-all';
+        renderSchedule(btn.dataset.day);
+      });
+    });
+
+    function renderItems(filter = 'all') {
+      const container = document.getElementById('itemsContainer');
+      if (!container) return;
+      const list = filter === 'all' ? ITEMS_DATA : ITEMS_DATA.filter(i => i.category === filter);
+      const noteStyles = {
+        warn: 'bg-terracotta-soft/80 border-terracotta/30 text-terracotta',
+        sage: 'bg-sage-soft border-sage/30 text-sage',
+        info: 'bg-butter/80 border-butter-border text-oat-dark',
+      };
+      container.innerHTML = list.map(group => `
+        <div class="bg-cream-card border ${group.cardBorder} rounded-3xl p-5 sm:p-6 shadow-card flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3.5">
+              <div class="flex items-center gap-2.5">
+                <span class="w-10 h-10 rounded-2xl bg-cream-bg border border-cream-border flex items-center justify-center text-xl shrink-0">${group.icon}</span>
+                <h3 class="font-bold text-caramel text-base sm:text-lg leading-snug">${group.title}</h3>
+              </div>
+              <span class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full border ${group.badgeStyle}">${group.badge}</span>
+            </div>
+            <ul class="space-y-2 text-sm text-caramel-muted">
+              ${group.items.map(item => `
+                <li class="flex items-start gap-2 leading-relaxed">
+                  <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-oat shrink-0"></span>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          ${group.note ? `<div class="rounded-2xl border px-3.5 py-2.5 text-xs sm:text-sm font-medium leading-relaxed ${noteStyles[group.noteType] || noteStyles.info}">${group.note}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.item-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.item-btn').forEach(b => {
+          const f = b.dataset.filter;
+          if (f === 'allowed') b.className = 'item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-sage border border-sage/40 hover:bg-sage-soft transition-all';
+          else if (f === 'forbidden') b.className = 'item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-terracotta border border-terracotta/40 hover:bg-terracotta-soft transition-all';
+          else b.className = 'item-btn px-4 py-2 rounded-full text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border hover:border-oat/50 transition-all';
+        });
+        btn.className = 'item-btn px-4 py-2 rounded-full text-sm font-semibold bg-oat text-white shadow-sm transition-all';
+        renderItems(filter);
+      });
+    });
+
+    const lightbox = document.getElementById('imageLightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+
+    function closeLightbox() {
+      if (!lightbox) return;
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.lightbox-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const img = trigger.querySelector('img');
+        if (!img) return;
+        lightboxImg.src = img.src;
+        lightboxImg.alt = trigger.dataset.lightboxCaption || '';
+        lightboxCaption.textContent = trigger.dataset.lightboxCaption || '';
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    closeLightboxBtn?.addEventListener('click', closeLightbox);
+    lightbox?.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+    function renderFlow() {
+      const btnContainer = document.getElementById('flowStepBtns');
+      const cardContainer = document.getElementById('flowContainer');
+      if (!btnContainer || !cardContainer) return;
+
+      btnContainer.innerHTML = FLOW_STEPS.map(s => `
+        <button type="button" data-target="flow-card-${s.step}" class="flow-jump-btn shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-cream-card border border-cream-border text-sm font-semibold text-caramel hover:border-oat hover:bg-butter/60 transition-all shadow-sm">
+          <span class="w-5 h-5 rounded-full bg-butter border border-butter-border text-oat-dark text-xs font-bold flex items-center justify-center">${s.step}</span>
+          <span>${s.label}</span>
+        </button>
+      `).join('');
+
+      cardContainer.innerHTML = FLOW_STEPS.map(s => `
+        <article id="flow-card-${s.step}" class="scroll-mt-24 bg-cream-card border border-cream-border rounded-3xl p-5 sm:p-6 shadow-card transition-all">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-3 border-b border-cream-line">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-butter border border-butter-border flex items-center justify-center text-xl shrink-0">${s.icon}</span>
+              <div>
+                <span class="text-xs font-bold text-oat-dark tracking-wider">STEP ${s.step}｜${s.label}</span>
+                <h3 class="text-lg font-bold text-caramel leading-tight">${s.title}</h3>
+              </div>
+            </div>
+            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-cream-bg border border-cream-border text-caramel-muted">${s.timing}</span>
+          </div>
+          <ul class="space-y-2.5 text-sm sm:text-[15px] text-caramel-muted">
+            ${s.points.map(p => `
+              <li class="flex items-start gap-2.5 leading-relaxed">
+                <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sage shrink-0"></span>
+                <span>${p}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </article>
+      `).join('');
+
+      btnContainer.querySelectorAll('.flow-jump-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const card = document.getElementById(btn.dataset.target);
+          if (!card) return;
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          card.classList.remove('highlight-pulse');
+          void card.offsetWidth;
+          card.classList.add('highlight-pulse');
+        });
+      });
+    }
+
+    let allMistakesOpen = false;
+
+    function updateToggleAllButton() {
+      const toggleBtn = document.getElementById('toggleAllMistakes');
+      if (!toggleBtn) return;
+      const items = document.querySelectorAll('#mistakesAccordion .accordion-item');
+      const openCount = document.querySelectorAll('#mistakesAccordion .accordion-item.open').length;
+      allMistakesOpen = items.length > 0 && openCount === items.length;
+      toggleBtn.textContent = allMistakesOpen ? '全部收合' : '全部展開';
+    }
+
+    function renderMistakes() {
+      const container = document.getElementById('mistakesAccordion');
+      if (!container) return;
+      container.innerHTML = MISTAKES_DATA.map(m => `
+        <div class="accordion-item bg-cream-bg/70 border border-cream-border rounded-2xl overflow-hidden transition-colors hover:border-oat/50">
+          <button type="button" class="accordion-trigger w-full flex items-center justify-between gap-3 px-4 py-3.5 text-left focus:outline-none focus:ring-2 focus:ring-oat/30" aria-expanded="false">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-xl bg-butter border border-butter-border text-oat-dark text-xs font-bold flex items-center justify-center shrink-0">${m.num}</span>
+              <span class="font-bold text-caramel text-sm sm:text-[15px] leading-snug">${m.title}</span>
+            </div>
+            <svg class="accordion-arrow w-5 h-5 text-oat shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <div class="px-4 pb-4 pt-1 pl-14 text-sm text-caramel-muted leading-relaxed border-t border-cream-line/80">${m.desc}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      container.querySelectorAll('.accordion-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.accordion-item');
+          const isOpen = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          updateToggleAllButton();
+        });
+      });
+
+      const toggleAllBtn = document.getElementById('toggleAllMistakes');
+      if (toggleAllBtn) {
+        toggleAllBtn.onclick = () => {
+          const nextOpen = !allMistakesOpen;
+          container.querySelectorAll('.accordion-item').forEach(item => {
+            item.classList.toggle('open', nextOpen);
+            const trigger = item.querySelector('.accordion-trigger');
+            if (trigger) trigger.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+          });
+          updateToggleAllButton();
+        };
+      }
+      updateToggleAllButton();
+    }
+
+    let currentViolationLevel = 'all';
+
+    function renderViolations() {
+      const container = document.getElementById('violationsContainer');
+      const empty = document.getElementById('violationsEmpty');
+      if (!container || !empty) return;
+      const query = (document.getElementById('violationSearch')?.value || '').trim().toLowerCase();
+      const levelStyles = {
+        '1': 'bg-butter text-caramel border-butter-border',
+        '2': 'bg-orange-soft text-caramel border-[#ECCAB0]',
+        '3': 'bg-terracotta-soft text-terracotta border-terracotta/40',
+        'severe': 'bg-crimson-soft text-[#8E3535] border-[#DFB5B5]',
+      };
+      const filtered = VIOLATIONS_DATA.filter(v => {
+        const matchLevel = currentViolationLevel === 'all' || v.level === currentViolationLevel;
+        const matchText = !query || v.text.toLowerCase().includes(query) || v.penalty.toLowerCase().includes(query);
+        return matchLevel && matchText;
+      });
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+      container.innerHTML = filtered.map(v => `
+        <div class="bg-cream-card border border-cream-border rounded-2xl p-4 shadow-card flex flex-col justify-between gap-3">
+          <div class="flex items-start justify-between gap-2">
+            <h4 class="font-bold text-caramel text-sm sm:text-[15px] leading-snug">${v.text}</h4>
+            <span class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full border ${levelStyles[v.level] || ''}">${v.label}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-caramel-muted bg-cream-bg/70 rounded-xl px-3 py-2 border border-cream-line">${v.penalty}</p>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('violationSearch')?.addEventListener('input', renderViolations);
+    document.querySelectorAll('.vio-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentViolationLevel = btn.dataset.level;
+        document.querySelectorAll('.vio-btn').forEach(b => {
+          const lv = b.dataset.level;
+          if (lv === '1') b.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-butter text-caramel border border-butter-border transition-all';
+          else if (lv === '2') b.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-orange-soft text-caramel border border-[#ECCAB0] transition-all';
+          else if (lv === '3') b.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta-soft text-terracotta border border-terracotta/40 transition-all';
+          else if (lv === 'severe') b.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-crimson-soft text-[#8E3535] border border-[#DFB5B5] transition-all';
+          else b.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-caramel-muted border border-cream-border transition-all';
+        });
+        btn.className = 'vio-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-oat text-white shadow-sm transition-all';
+        renderViolations();
+      });
+    });
+
+    const CHECKLIST_STORAGE_KEY = 'gsat_116_checklist_v2';
+
+    function loadChecklistState() {
+      try {
+        const raw = localStorage.getItem(CHECKLIST_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) { return []; }
+    }
+
+    function saveChecklistState(state) {
+      try { localStorage.setItem(CHECKLIST_STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function updateChecklistProgress(checkedIndices) {
+      const total = CHECKLIST_ITEMS.length;
+      const done = checkedIndices.length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const statusText = document.getElementById('checklistStatusText');
+      const percentText = document.getElementById('checklistPercent');
+      const bar = document.getElementById('checklistProgressBar');
+      if (statusText) statusText.textContent = `已完成 ${done} / ${total} 項檢查`;
+      if (percentText) percentText.textContent = `${pct}%`;
+      if (bar) bar.style.width = `${pct}%`;
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklistItems');
+      if (!container) return;
+      const saved = new Set(loadChecklistState());
+      container.innerHTML = CHECKLIST_ITEMS.map((text, idx) => `
+        <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-cream-bg/70 border border-cream-border hover:border-oat/50 cursor-pointer transition-colors">
+          <input type="checkbox" class="cream-checkbox sr-only" data-idx="${idx}" ${saved.has(idx) ? 'checked' : ''} />
+          <span class="custom-check mt-0.5 w-5 h-5 rounded-lg border-2 border-oat/50 bg-white flex items-center justify-center shrink-0 transition-colors">
+            <svg class="w-3.5 h-3.5 text-white opacity-0 scale-75 transition-all" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+          </span>
+          <span class="check-text text-sm sm:text-[15px] text-caramel leading-snug transition-colors">${text}</span>
+        </label>
+      `).join('');
+
+      container.querySelectorAll('.cream-checkbox').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const current = Array.from(container.querySelectorAll('.cream-checkbox:checked')).map(el => Number(el.dataset.idx));
+          saveChecklistState(current);
+          updateChecklistProgress(current);
+        });
+      });
+      updateChecklistProgress(Array.from(saved));
+    }
+
+    document.getElementById('resetChecklistBtn')?.addEventListener('click', () => {
+      saveChecklistState([]);
+      renderChecklist();
+      showToast('已重置所有檢查項目');
+    });
+
+    const backToTopBtn = document.getElementById('backToTop');
+    if (backToTopBtn) {
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.add('opacity-100');
+        } else {
+          backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.remove('opacity-100');
+        }
+      });
+      backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+
+    renderDates();
+    updateCountdown();
+    setInterval(updateCountdown, 60000);
+    renderSchedule('all');
+    renderItems('all');
+    renderFlow();
+    renderMistakes();
+    renderViolations();
+    renderChecklist();
+  </script>
+</body>
+</html>
